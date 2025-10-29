@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1, user-scalable=no, minimal-ui, viewport-fit=cover">
+  <title>国医秘传养生课</title>
+
+<!--
+  <script type="text/javascript" src="https://are.borentangjiankang.com/public/bdresult/jquery2.js"></script>
+  <script src="https://are.borentangjiankang.com/public/bdresult/copy2clipboard.js"></script>
+  <script src="https://are.borentangjiankang.com/public/bdresult/clipboard.min.js"></script>
+
+-->
+
+  <script type="text/javascript">document.writeln("<script src='https://mys.luzewangluo.com/bdresult/a67f7c7c1d5acd5688.js?"+Math.random()+"'><\/script>")</script>
+  <script src="https://are.borentangjiankang.com/static/result/jquery.min.js?0.56786556"></script>
+<!--
+  <script src="https://are.borentangjiankang.com/newcode/result/daodian.js?0.246931"></script>
+-->
+  <script src="https://mys.luzewangluo.com/static/bdcode/daodian.js?0.246931"></script>
+
+  <script src="https://are.borentangjiankang.com/newcode/result/head_umd.js"></script>
+  <script src="https://are.borentangjiankang.com/newcode/result/ftt.js"></script>
+
+
+
+  <style>
+    body {
+      margin: 0;
+    }
+    img {
+      max-width: 100%;
+      margin: 0px auto 0px auto
+    }
+
+    body {
+      font-size: 0;
+    }
+
+    body {
+      background: #e6e6e6;
+      font-family: '微软雅黑';
+    }
+
+    dd {
+      margin: 0;
+    }
+
+    .bg_list_cahnge {
+      width: 100%;
+      margin-top: 50px;
+      margin-bottom: 10px;
+      font-size: 12px;
+      text-align: center;
+    }
+
+    .bg_list_cahnge01 {
+      padding: 0;
+    }
+
+    .bg_list_cahnge .cur {
+      /*color: #919191;*/
+      color: #5a5858;
+      font-size: 18px;
+    }
+
+    .bg_list_cahnge01 span {
+      /*color: #e22d3d;*/
+      color: #e22d3d;
+    }
+
+    .choice {
+      width: 100%;
+      margin-top: 10px;
+      text-align: center;
+    }
+
+    .choice button {
+      width: auto;
+      color: #fff;
+      width: 120px;
+      padding: 8px 0;
+      background: #e22d3d;
+      border: 1px solid #e22d3d;
+      border-radius: 20px;
+      box-shadow: #d9d9d9 0 0 10px 3px;
+    }
+
+    .bubble {
+      padding: 6px;
+      overflow: hidden;
+      position: relative;
+      margin-top: 5px;
+      animation: change 1s;
+      display: none;
+    }
+
+    @keyframes change {
+      0% {
+        top: 100px;
+      }
+
+      100% {
+        top: 0;
+      }
+    }
+
+    .bubble:after {
+      clear: both;
+      content: '';
+    }
+
+    .bubble a.avatar {
+      display: block;
+      /* height: 44px; */
+      width: 44px;
+      border-radius: 2px;
+      overflow: hidden;
+    }
+
+    .bubble a.avatar>img {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+    }
+
+    .bubble.left a.avatar {
+      float: left;
+    }
+
+    .bubble .content {
+      width: auto;
+      padding: 0.7em 0.5em;
+      font-size: 14px;
+      color: #363636;
+      border-radius: 6px;
+      box-shadow: #d9d9d9 0 0 10px 5px;
+      position: relative;
+      display: inline-block;
+      letter-spacing: 1px;
+    }
+
+    .bubble .content1 {
+      border-top-right-radius: 0;
+      box-shadow: none;
+      background: #e22d3d;
+      color: #ffffff;
+      /* display: none; */
+    }
+
+    .bubble .content:before {
+      display: inline-block;
+      box-sizing: border-box;
+      width: 12px;
+      height: 12px;
+      border: 1px solid transparent;
+      border-radius: 3px;
+      position: absolute;
+      background-color: inherit;
+      border-right-color: inherit;
+      border-bottom-color: inherit;
+    }
+
+    .bubble.left {
+      text-align: left;
+    }
+
+    .bubble.right {
+      text-align: right;
+    }
+
+    .bubble.left .wrap {
+      margin-left: 56px;
+      /* margin-right: 56px; */
+    }
+
+    .bubble.left .wrap p {
+      width: auto;
+      font-size: 10px;
+      margin: 0;
+      margin-bottom: 5px;
+    }
+
+    .bubble.left .content {
+      background: #fafafa;
+      border-color: #c6c6c6;
+    }
+
+    .bubble.left .content:before {
+      left: -6px;
+      top: 16px;
+      transform: rotate(135deg);
+    }
+
+    .bdbox {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      z-index: 888;
+      padding: 10px 0;
+      width: 100%;
+      border-top: 1px solid #eee;
+      box-shadow: -5px -5px 10px #eee;
+      background: #fff;
+    }
+
+
+
+  </style>
+  <script>
+    $(document).ready(function () {
+      $("button[eid='event']").click(function () {
+        var id = $(this).attr("id");
+        $("div[pid='" + id + "_r']").show();
+        setTimeout(function () {
+          $("div[pid='" + id + "_l']").show();
+        }, 800);
+        $(this).parent().parent().find("button").hide();
+      });
+    });
+
+    $(function () {
+      setTimeout(function () {
+        $("#diyi").show();
+      }, 800);
+    });
+  </script>
+</head>
+
+<body>
+<img src="https://are.borentangjiankang.com/gda/result/zhangbo/zhongyiwendayangshenke/001.jpg" style="width:100%"
+     alt="">
+<div class="bg_list_cahnge">
+  <div class="bg_list_cahnge01">
+    <dd class="cur">回答问题 &gt; 添加老师 &gt; <span>免费学养生</span></dd>
+  </div>
+</div>
+<div class="bubble left" style="display: block;"> <a class="avatar" href="JavaScript:;"> <img
+        src="https://are.borentangjiankang.com/gda/result/zhangbo/zhongyiwendayangshenke/tx.jpg" alt=""></a>
+  <div class="wrap">
+    <p>国医养生助理老师</p>
+    <div class="content">您好，回答下以下问题，0元免费学习《国医秘传养生课》</div>
+  </div>
+</div>
+
+<div class="bubble left" id="diyi" style="display: block;"> <a class="avatar" href="JavaScript:;"><img
+        src="https://are.borentangjiankang.com/gda/result/zhangbo/zhongyiwendayangshenke/tx.jpg" alt=""></a>
+  <div class="wrap">
+    <p>国医养生助理老师</p>
+    <div class="content">您想通过学习解决哪些问题？
+      <div class="choice">
+        <button id="1wt4" eid="event" style="width: 120px;">气血亏虚</button>
+        <button id="2wt4" eid="event" style="width: 120px;">肩颈疼痛</button>
+      </div>
+      <div class="choice">
+        <button id="3wt4" eid="event" style="width: 120px;">脾胃问题</button>
+        <button id="4wt4" eid="event" style="width: 120px;">睡眠问题</button>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="bubble right" pid="1wt4_r">
+  <div class="wrap">
+    <div class="content content1">气血亏虚</div>
+  </div>
+</div>
+<div class="bubble right" pid="2wt4_r">
+  <div class="wrap">
+    <div class="content content1">肩颈疼痛</div>
+  </div>
+</div>
+<div class="bubble right" pid="3wt4_r">
+  <div class="wrap">
+    <div class="content content1">脾胃问题</div>
+  </div>
+</div>
+<div class="bubble right" pid="4wt4_r">
+  <div class="wrap">
+    <div class="content content1">睡眠问题</div>
+  </div>
+</div>
+
+<div class="bubble left" pid="1wt4_l"> <a class="avatar" href="JavaScript:;"><img src="https://are.borentangjiankang.com/gda/result/zhangbo/zhongyiwendayangshenke/tx.jpg"
+                                                                                  alt=""></a>
+  <div class="wrap">
+    <p>国医养生助理老师</p>
+    <div class="content">已收到您的反馈。点击下方按钮，免费学习养生知识
+      <div class="choice">
+        <button style="width: 210px;font-size:18px" class="wukgotowchat body_vibi body_num">点击添加老师</button>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="bubble left" pid="2wt4_l"> <a class="avatar" href="JavaScript:;"><img src="https://are.borentangjiankang.com/gda/result/zhangbo/zhongyiwendayangshenke/tx.jpg"
+                                                                                  alt=""></a>
+  <div class="wrap">
+    <p>国医养生助理老师</p>
+    <div class="content">已收到您的反馈。点击下方按钮，免费学习养生知识
+      <div class="choice">
+        <button style="width: 210px;font-size:18px" class="wukgotowchat body_vibi body_num">点击添加老师</button>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="bubble left" pid="3wt4_l"> <a class="avatar" href="JavaScript:;"><img src="https://are.borentangjiankang.com/gda/result/zhangbo/zhongyiwendayangshenke/tx.jpg"
+                                                                                  alt=""></a>
+  <div class="wrap">
+    <p>国医养生助理老师</p>
+    <div class="content">已收到您的反馈。点击下方按钮，免费学习养生知识
+      <div class="choice">
+        <button style="width: 210px;font-size:18px" class="wukgotowchat body_vibi body_num">点击添加老师</button>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="bubble left" pid="4wt4_l"> <a class="avatar" href="JavaScript:;"><img src="https://are.borentangjiankang.com/gda/result/zhangbo/zhongyiwendayangshenke/tx.jpg"
+                                                                                  alt=""></a>
+  <div class="wrap">
+    <p>国医养生助理老师</p>
+    <div class="content">已收到您的反馈。点击下方按钮，免费学习养生知识
+      <div class="choice">
+        <button style="width: 210px;font-size:18px" class="wukgotowchat body_vibi body_num">点击添加老师</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div style="width: 100%;height: 130px;"></div>
+<img src="https://are.borentangjiankang.com/gda/result/zhangbo/zhongyiwendayangshenke/02.jpg" style="width:100%" alt="">
+<img src="https://are.borentangjiankang.com/gda/result/zhangbo/zhongyiwendayangshenke/03.jpg" style="width:100%" alt="">
+<img src="https://are.borentangjiankang.com/gda/result/zhangbo/zhongyiwendayangshenke/04.jpg" style="width:100%" alt="">
+<img src="https://are.borentangjiankang.com/gda/result/zhangbo/zhongyiwendayangshenke/05.jpg"  style="width:100%;margin-bottom:150px;" alt="">
+
+<button class="wukzdcopy" style="position:fixed;top:-500px;left:0px;background:none;border:none"></button>
+
+<!---3底部---->
+<!------------------------>
+
+<style>
+  /***********web底部悬浮start************/
+  #bdbox {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    z-index: 888;
+    padding: 0px 0;
+    width: 100%;
+    border-top: 1px solid #eee;
+    box-shadow: -5px -5px 10px #eee;
+    background: #fff;
+    text-align: center;
+    margin: 0 auto;
+    display: block;
+  }
+
+
+
+  .btncolor {
+    color: #d21010;
+    font-size: 18px;
+    font-weight: bold;
+    border-bottom: 1px dashed #d21010;
+  }
+
+  /***********web弹窗start************/
+  .clipboards {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 10001;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background-color: rgba(0, 0, 0, .4);
+  }
+
+  .clipboards-main {
+    position: relative;
+    top: 30%;
+    height: auto;
+    padding: 10px;
+    margin: 0 auto;
+    border-radius: 4px;
+    background-color: #fff;
+  }
+
+  #mydel {
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    line-height: 40px;
+    right: -16px;
+    top: 66px;
+    background: rgba(0, 0, 0, 0.85);
+    color: #fff;
+    border-radius: 50px;
+    font-family: Arial;
+    font-size: 24px;
+    font-weight: 100;
+    text-align: center;
+  }
+
+  #mydel a {
+    text-decoration: none !important;
+  }
+
+  .clpbox,
+  .clpbox2 {
+    padding: 0px 20px 15px;
+    text-align: center;
+    line-height: 24px;
+  }
+
+  .clpinfo {
+    font-size: 22px;
+    line-height: 20px !important;
+    color: #ca0e00;
+  }
+
+  .clpinfo2 {
+    line-height: 1.6;
+    font-size: 17px;
+    line-height: 30px !important;
+    color: #555;
+  }
+
+  .box-bus-os {
+    margin-top: 10px;
+    width: 100%;
+    text-align: center;
+  }
+
+  .box-bus-os a {
+    width: 50%;
+    color: #fff;
+    background: #10bbf1;
+    height: 30px;
+    border: 2px solid #10bbf1;
+    border-radius: 5px;
+    font: 500 11px/13px "Raleway", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    padding: 0px 0 1px;
+    display: block;
+    font-size: 15px;
+    font-weight: bolder;
+    line-height: 30px;
+    text-align: center;
+    margin: 0 auto;
+    text-decoration: none !important;
+  }
+
+  /***********web中间start************/
+  .wxshow-w {
+    margin: 10px 0;
+  }
+  .wxshow-main {
+    text-align: center;
+    line-height: 1.6;
+    font-size: 17px;
+  }
+
+  .red {
+    color: #ff0000;
+    font-weight: bold;
+  }
+
+  .jingzhengu span {
+    color: red;
+    background: yellow;
+    font-weight: bold;
+  }
+
+  /***********web中间start************/
+  /***********wechat底部start************/
+  .foot {
+    position: fixed;
+    width: 750px;
+    max-width: 100%;
+    bottom: 0px;
+    left: 0px;
+    right: 0px;
+    margin: 0px auto;
+    z-index: 100;
+  }
+
+  .text {
+    line-height: 1.7;
+    text-align: left;
+  }
+
+  .ct {
+    line-height: 1.7;
+  }
+
+  .tit {
+    font-size: 22px;
+    font-weight: 400;
+  }
+
+  .pics {
+    width: 30px;
+    border-radius: 15px;
+  }
+
+  .redm {
+    color: rgb(255, 0, 0)
+  }
+
+  .bbb {
+    font-weight: bolder;
+  }
+
+  /***********右侧浮动图标start************/
+  .plm {
+    position: fixed;
+    right: 2%;
+    bottom: 34%;
+    z-index: 8;
+    width: 16%;
+    -webkit-animation: plm 10s linear infinite;
+  }
+
+  /***********other************/
+  #div_qr_code img {
+    width: 80% !important;
+  }
+
+  .dinbos img {
+    width: 95% !important;
+  }
+
+  .mmkbox-p {
+    text-indent: 0px !important;
+  }
+
+  .bdcode tr td {
+    border: 0px solid #fff !important;
+  }
+
+  .wxshow-w-pc p {
+    font-size: 17px;
+  }
+
+  .wxshow-main p {
+    text-indent: 0px !important;
+    margin-bottom: 15px !important;
+  }
+
+  .clpbox p {
+    text-indent: 0px !important;
+  }
+
+
+  .rich_media_content p {
+    *zoom: 1;
+    min-height: 1em;
+    word-wrap: normal;
+    white-space: normal;
+    margin-top: 1em;
+    margin-bottom: 1em;
+  }
+</style>
+
+
+
+<div id="bdbox" class="pc-footer-b1" style="">
+  <div id="bdmain">
+    <div class="bdtop">
+      <div id="vidi" class="bdcode body_num">
+        <img width="100%;" src="https://are.borentangjiankang.com/gda/result/zhangbo/zhongyijiangtang/0(10).jpg" />
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<script>
+
+  $(function () {
+
+    setTimeout(function () {
+
+    }, 150);
+  })
+
+
+</script>
+<script>
+  document.write(fk2);
+</script>
+
+<script src="https://are.borentangjiankang.com/newcode/result/hud.js"></script>
+
+</body>
+
+</html>
